@@ -17,8 +17,6 @@
 | **Distributed_Job_Queue** | **Redis** job queuing backend with reliable workers, job dependencies, exponential backoff retries, and Swagger docs. | [View Repo](https://github.com/poojasahuu2006-design/redis-job-queue-backend-) · [Live Demo](https://redis-job-queue-backend1.onrender.com/api-docs/) |
 | **Banking_Transaction_Ledger** | Banking transaction backend featuring **double-entry ledger architecture**, **MongoDB ACID transactions**, and session-safe REST APIs. | [View Repo](https://github.com/poojasahuu2006-design/Backend_Bank_transaction) · [Live Demo](https://backend-bank-transaction-2.onrender.com/api-docs/) |
 | **Backend_Rate_Limiter** | High-concurrency API rate limiter implementing **Token Bucket** & **Sliding Window** algorithms with Swagger and Postman testing. | [View Repo](https://github.com/poojasahuu2006-design/backend-rate-limiter) · [Live Demo](https://rate-limiter-lfpe.onrender.com/api-docs/) |
-| **AI_House_Planner** | 2D/3D architectural floor plan generator built with **React**, **Three.js**, **Node.js**, **Express**, and **MongoDB Atlas**. | [View Repo](https://github.com/poojasahuu2006-design/AI_LAYOUT_GENERATOR) · [Live Demo](https://ai-house-planner-frontend.onrender.com/) |
-| **RAID_Storage_Simulator** | Interactive simulator visualizing **RAID (0, 1, 5, 6, 10)** data striping, parity distribution, drive rebuilds, and fault tolerance. | [View Repo](https://github.com/poojasahuu2006-design/Raid_Simulator) · [Live Demo](https://raid-sim-v1.surge.sh/) |
 
 ### 🟡 Intermediate Projects
 | Project Name | Description | Links |
